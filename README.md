@@ -1,3 +1,3 @@
 # me-in-markdown
 
-My name is Jacob Viloria and I came to *Chatsworth Charter* to be in *Magnet*. I hope to be successful in this class and hope to help my peers as much as possible.
+My name is Jacob Viloria and I came to *Chatsworth Charter* to be in *Magnet*. I hope to be successful in this class and want to help my peers as much as possible. Something that I think gives me an advantage is that I was enrolled in a robotics class called **Great Minds Robotics** before going to high school. Things I do in my free time include hanging out with my friends at other places than school and playing video games with my cousins.
