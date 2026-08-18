@@ -6,4 +6,6 @@ My favorite sport is soccer. I want to try **joining the sport** next semester a
 
 Again, I am motivated to pass the class and continue chasing my goal. Since I do well in *Science* and *Math*, I hope to have an advantage. I look forward to having a great year and to have fun as much as possible. Thanks for having me!!
 
+[Here is the link to my playlist](https://open.spotify.com/playlist/5W7vxbRz8gla819isMkC6X?si=Q0Lp80I-TjiMEGGof9cD2Q&utm_source=copy-link&pi=FLrHXFZ1TJ62S)
+
 ![Here is my collage!!](image.png)
